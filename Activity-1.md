@@ -16,6 +16,7 @@ The following squares will now be placed in the Panel relative to that initial S
 
 Cool. Let's make sure that we can still view everything though when the width changes. We can do this with adaptive triggers, but for now let's add a scroller.
 
-    `            <ScrollViewer VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Disabled" HorizontalScrollMode="Disabled"></scrollViewer>
+    `<ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" HorizontalScrollMode="Enabled" IsEnabled="True">`
+
 
 
