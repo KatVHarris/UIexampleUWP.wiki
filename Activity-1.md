@@ -16,11 +16,3 @@ The following squares will now be placed in the Panel relative to that initial S
 
 Cool. 
 
-
-<h2>Activity 2 - </h2>
-
-
-<h2>Activity 3 - </h2>
-
-
-<h2>Activity 4 - </h2>
