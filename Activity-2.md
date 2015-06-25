@@ -47,3 +47,10 @@ Now we need to move the Relative Panel we made before with the ScrollViewer into
                 </ScrollViewer>
             </SplitView>
          </RelativePanel>`
+
+The visual side of the code is now complete. To have it work we need to add the Button Functionality. In the Main.xaml.cs file add the following to the Class:
+
+     private void SplitViewButton_Click(object sender, RoutedEventArgs e)
+        {
+            MySplitView.IsPaneOpen = !MySplitView.IsPaneOpen;
+        } 
