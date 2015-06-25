@@ -44,7 +44,7 @@ Next we need to define what our States are and what happens to the layout as a r
             </VisualStateGroup>
      </VisualStateManager.VisualStateGroups>    
 
-In my Visual State Set Trigger I Targeted the SplitView Pane, and adjusted it's display mode so it doesn't push our content to the right. 
+In my Visual State Set Trigger I Targeted the SplitView Pane, and adjusted it's display mode so it doesn't push our content to the right. Becuase we are setting the Split View's Display mode in the State Triggers we need to remove it from the inline statement of the <SplitView> to avoid confusion. 
 
 
-And there you have it. 
+Test it on phone and desktop and the views should adjust accordingly. 
