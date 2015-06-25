@@ -34,5 +34,16 @@ Next lets add the Split View. In all Split views your menus will exist in a Spli
             </SplitView.Pane>
          </SplitView>`
 
-Now we need to move the Relative Panel we made before with the ScrollViewer into our SplitView so that they can be inline with each other. 
+Now we need to move the Relative Panel we made before with the ScrollViewer into our SplitView so that they can be inline with each other. The code should look like this:
 
+    `                </SplitView.Pane>
+                <ScrollViewer VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Disabled" HorizontalScrollMode="Disabled">
+                    <RelativePanel Margin="50,38,0,0" VerticalAlignment="Top" HorizontalAlignment="Left" Width="300" Grid.Row="1">
+                        <Rectangle x:Name="Rectangle1" Fill="Red" Height="100" Width="100"/>
+                        <Rectangle x:Name="Rectangle2" Fill="Blue" Height="100" Width="100" RelativePanel.RightOf="Rectangle1" Margin="8,0,0,0"/>
+                        <Rectangle x:Name="Rectangle3" Fill="Green" Height="100" Width="100" RelativePanel.Below="Rectangle1" Margin="0,8,0,0"/>
+                        <Rectangle x:Name="Rectangle4" Fill="Yellow" Height="100" Width="100" RelativePanel.AlignBottomWithPanel="True" RelativePanel.AlignRightWithPanel="True" Margin="0,8,0,0"/>
+                    </RelativePanel>
+                </ScrollViewer>
+            </SplitView>
+         </RelativePanel>`
