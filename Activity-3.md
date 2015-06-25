@@ -2,7 +2,7 @@
 
 State Triggers and Adaptive Triggers are the two ways to do this. In this Example I'll show state triggers to adjust the layouts as the view width decreases. 
 
-            <VisualStateManager.VisualStateGroups>
+    <VisualStateManager.VisualStateGroups>
             <!-- Visual states reflect the application's window size -->
             <VisualStateGroup>
                 <VisualState x:Name="WideLayout">
@@ -24,6 +24,6 @@ State Triggers and Adaptive Triggers are the two ways to do this. In this Exampl
                     </VisualState.Setters>
                 </VisualState>
             </VisualStateGroup>
-        </VisualStateManager.VisualStateGroups>    
+     </VisualStateManager.VisualStateGroups>    
 
 And there you have it. 
