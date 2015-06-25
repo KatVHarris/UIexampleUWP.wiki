@@ -13,4 +13,14 @@ The following squares will now be placed in the Panel relative to that initial S
      <Rectangle x:Name="Square3" Fill="Green" Height="50" Width="50" RelativePanel.AlignRightWithPanel="True"/>
      <Rectangle x:Name="Square4" Fill="Yellow" Height="50" Width="50" RelativePanel.Below="Rectangle3" RelativePanel.AlignHorizontalCenterWith="Rectangle3" Margin="0,8,0,0"/>`    
 
+
 Cool. 
+
+
+<h2>Activity 2 - </h2>
+
+
+<h2>Activity 3 - </h2>
+
+
+<h2>Activity 4 - </h2>
