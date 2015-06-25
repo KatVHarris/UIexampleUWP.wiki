@@ -14,24 +14,24 @@ The first part is to add a button that will pull out the menu.
 
 Next lets add the Split View. In all Split views your menus will exist in a SplitView.Pane xaml object. 
 
-    `        <SplitView x:Name="MySplitView" PaneBackground="{ThemeResource ApplicationPageBackgroundThemeBrush}" OpenPaneLength="200"
+    `            <SplitView x:Name="MySplitView" DisplayMode="Inline"  PaneBackground="{ThemeResource ApplicationPageBackgroundThemeBrush}" OpenPaneLength="200"
                    RelativePanel.AlignRightWithPanel="True" RelativePanel.AlignLeftWithPanel="True" RelativePanel.Below="SplitViewButton">
-            <SplitView.Pane>
-                <RelativePanel>
-                    <!-- Static Relativepanel, substitutes nested stackpanel or grid with rows/columns for this simple scenario -->
-                    <AppBarButton x:Name="BackgroundButton" Icon="Pictures"/>
-                    <TextBlock Text="Background"  
+                <SplitView.Pane>
+                    <RelativePanel>
+                        <!-- Static Relativepanel, substitutes nested stackpanel or grid with rows/columns for this simple scenario -->
+                        <AppBarButton x:Name="BackgroundButton" Icon="Pictures"/>
+                        <TextBlock Text="Background"  
                                RelativePanel.RightOf="BackgroundButton" />
-                    <AppBarButton x:Name="LockButton" Icon="SetLockScreen" 
+                        <AppBarButton x:Name="LockButton" Icon="SetLockScreen" 
                                   RelativePanel.Below="BackgroundButton"/>
-                    <TextBlock Text="Lock screen"  
+                        <TextBlock Text="Lock screen"  
                                RelativePanel.RightOf="LockButton" RelativePanel.Below="BackgroundButton"  />
-                    <AppBarButton x:Name="CameraButton" Icon="Camera" 
+                        <AppBarButton x:Name="CameraButton" Icon="Camera" 
                                   RelativePanel.Below="LockButton" />
-                    <TextBlock Text="Camera"  
+                        <TextBlock Text="Camera"  
                                RelativePanel.RightOf="CameraButton" RelativePanel.Below="LockButton" />
-                </RelativePanel>
-            </SplitView.Pane>
+                    </RelativePanel>
+                </SplitView.Pane>
          </SplitView>`
 
 Now we need to move the Relative Panel we made before with the ScrollViewer into our SplitView so that they can be inline with each other. The code should look like this:
