@@ -9,10 +9,13 @@ Then Lets add some content to this panel that will be relative to our initial or
 
 The following squares will now be placed in the Panel relative to that initial Square.    
 
-    `<Rectangle x:Name="Square2" Fill="Blue" Height="50" Width="50" RelativePanel.RightOf="Rectangle1" Margin="8,0,0,0"/>
+    <Rectangle x:Name="Square2" Fill="Blue" Height="50" Width="50" RelativePanel.RightOf="Rectangle1" Margin="8,0,0,0"/>
      <Rectangle x:Name="Square3" Fill="Green" Height="50" Width="50" RelativePanel.AlignRightWithPanel="True"/>
-     <Rectangle x:Name="Square4" Fill="Yellow" Height="50" Width="50" RelativePanel.Below="Rectangle3" RelativePanel.AlignHorizontalCenterWith="Rectangle3" Margin="0,8,0,0"/>`    
+     <Rectangle x:Name="Square4" Fill="Yellow" Height="50" Width="50" RelativePanel.Below="Rectangle3" RelativePanel.AlignHorizontalCenterWith="Rectangle3" Margin="0,8,0,0"/>         
 
 
-Cool. 
+Cool. Let's make sure that we can still view everything though when the width changes. We can do this with adaptive triggers, but for now let's add a scroller.
+
+    `            <ScrollViewer VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Disabled" HorizontalScrollMode="Disabled"></scrollViewer>
+
 
