@@ -1,1 +1,1 @@
-<h3> Activity </h3>
+<h3>Split View</h3>
