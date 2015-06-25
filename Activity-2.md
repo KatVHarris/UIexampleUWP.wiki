@@ -4,7 +4,7 @@ Split view is UWP's Hamburger menus. There are four styles of menu that you can 
 
 The first part is to add a button that will pull out the menu. 
 
-    `        <RelativePanel Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+    `<RelativePanel Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
             <Button Name="SplitViewButton" Background="Transparent" Padding="0,-6" Margin="12" Click="SplitViewButton_Click">
                 <FontIcon FontFamily="{ThemeResource ContentControlThemeFontFamily}" Glyph="&#x2261;" FontSize="32" Margin="0,-8,0,0"/>
             </Button>
@@ -14,7 +14,7 @@ The first part is to add a button that will pull out the menu.
 
 Next lets add the Split View. In all Split views your menus will exist in a SplitView.Pane xaml object. 
 
-    `            <SplitView x:Name="MySplitView" DisplayMode="Inline"  PaneBackground="{ThemeResource ApplicationPageBackgroundThemeBrush}" OpenPaneLength="200"
+    `<SplitView x:Name="MySplitView" DisplayMode="Inline"  PaneBackground="{ThemeResource ApplicationPageBackgroundThemeBrush}" OpenPaneLength="200"
                    RelativePanel.AlignRightWithPanel="True" RelativePanel.AlignLeftWithPanel="True" RelativePanel.Below="SplitViewButton">
                 <SplitView.Pane>
                     <RelativePanel>
@@ -36,7 +36,7 @@ Next lets add the Split View. In all Split views your menus will exist in a Spli
 
 Now we need to move the Relative Panel we made before with the ScrollViewer into our SplitView so that they can be inline with each other. The code should look like this:
 
-    `                </SplitView.Pane>
+    `</SplitView.Pane>
                 <ScrollViewer VerticalScrollBarVisibility="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Disabled" HorizontalScrollMode="Disabled">
                     <RelativePanel Margin="50,38,0,0" VerticalAlignment="Top" HorizontalAlignment="Left" Width="300" Grid.Row="1">
                         <Rectangle x:Name="Rectangle1" Fill="Red" Height="100" Width="100"/>
